@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AutoGear - Car Products</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f4f4;
+}
+
+header {
+    background: #111;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background: #333;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+.hero {
+    background: url('https://images.unsplash.com/photo-1503376780353-7e6692767b70') center/cover;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.products {
+    padding: 40px;
+    text-align: center;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+    gap: 20px;
+}
+
+.product {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.product img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+button {
+    background: orange;
+    border: none;
+    padding: 10px 20px;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: darkorange;
+}
+
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>AutoGear</h1>
+<p>Your One-Stop Shop for Car Products</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#products">Products</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+Best Car Accessories
+</div>
+
+<section class="products" id="products">
+<h2>Popular Products</h2>
+
+<div class="product-grid">
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2">
+<h3>Car Vacuum Cleaner</h3>
+<p>$29.99</p>
+<button>Buy Now</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1619767886558-efdc259cde1a">
+<h3>LED Headlights</h3>
+<p>$49.99</p>
+<button>Buy Now</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1625047509248-ec889cbff17f">
+<h3>Phone Mount</h3>
+<p>$19.99</p>
+<button>Buy Now</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1615906655593-ad0386982a0f">
+<h3>Car Seat Cover</h3>
+<p>$39.99</p>
+<button>Buy Now</button>
+</div>
+
+</div>
+</section>
+
+<section id="contact" style="padding:40px;text-align:center;">
+<h2>Contact Us</h2>
+<p>Email: support@autogear.com</p>
+<p>Phone: (123) 456-7890</p>
+</section>
+
+<footer>
+<p>© 2026 AutoGear. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
